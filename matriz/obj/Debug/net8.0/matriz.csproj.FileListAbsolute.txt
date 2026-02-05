@@ -1,0 +1,4 @@
+C:\Users\matheus.goliveira28\source\repos\matriz\obj\Debug\net8.0\matriz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matheus.goliveira28\source\repos\matriz\obj\Debug\net8.0\matriz.AssemblyInfoInputs.cache
+C:\Users\matheus.goliveira28\source\repos\matriz\obj\Debug\net8.0\matriz.AssemblyInfo.cs
+C:\Users\matheus.goliveira28\source\repos\matriz\obj\Debug\net8.0\matriz.csproj.CoreCompileInputs.cache
