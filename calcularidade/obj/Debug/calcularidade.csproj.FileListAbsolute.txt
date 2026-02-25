@@ -1,0 +1,11 @@
+C:\Users\matheus.goliveira28\source\repos\calcularidade\bin\Debug\calcularidade.exe.config
+C:\Users\matheus.goliveira28\source\repos\calcularidade\bin\Debug\calcularidade.exe
+C:\Users\matheus.goliveira28\source\repos\calcularidade\bin\Debug\calcularidade.pdb
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.csproj.AssemblyReference.cache
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.frmCalcularIdade.resources
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.Properties.Resources.resources
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.csproj.GenerateResource.cache
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.csproj.CoreCompileInputs.cache
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.exe
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.pdb
+C:\Users\matheus.goliveira28\source\repos\calcularidade\obj\Debug\calcularidade.exe.config

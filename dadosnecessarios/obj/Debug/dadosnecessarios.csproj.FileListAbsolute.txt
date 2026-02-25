@@ -1,0 +1,11 @@
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\bin\Debug\dadosnecessarios.exe.config
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\bin\Debug\dadosnecessarios.exe
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\bin\Debug\dadosnecessarios.pdb
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.csproj.AssemblyReference.cache
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.frmFormularioSimples.resources
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.Properties.Resources.resources
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.csproj.GenerateResource.cache
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.csproj.CoreCompileInputs.cache
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.exe
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.pdb
+C:\Users\matheus.goliveira28\source\repos\dadosnecessarios\obj\Debug\dadosnecessarios.exe.config
